@@ -19,5 +19,6 @@ public class word_on_the_paper {
           System.out.println();
             t--;
           }
+          sc.close();
     }
 }
