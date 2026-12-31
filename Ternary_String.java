@@ -33,6 +33,7 @@ public class Ternary_String {
         }
         
         System.out.println(ans != Integer.MAX_VALUE ? ans : 0);
+        t--;
        }
        sc.close();
     }
